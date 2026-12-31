@@ -1,0 +1,137 @@
+{
+  "siteUrl": "https://evgenii-rubin.vercel.app",
+  "measuredAt": "2026-12-31T17:10:09.835Z",
+  "commit": "80b84e270e2c4dd5728aa9f8a80b50062a5d9042",
+  "lighthouse": {
+    "lighthouseVersion": "13.5.0",
+    "runsPerPage": 3,
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "scriptBytes": 128678,
+    "pages": [
+      {
+        "url": "https://evgenii-rubin.vercel.app/",
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1882,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 74,
+        "scriptBytes": 128678,
+        "totalBytes": 262840
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/about",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1894,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 42,
+        "scriptBytes": 122630,
+        "totalBytes": 223694
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/projects",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1896,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 44,
+        "scriptBytes": 128426,
+        "totalBytes": 269069
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/resume",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1894,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 38,
+        "scriptBytes": 124904,
+        "totalBytes": 225543
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/contact",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1508,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 38,
+        "scriptBytes": 123180,
+        "totalBytes": 223604
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/projects/kanban-board",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1893,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 40,
+        "scriptBytes": 128165,
+        "totalBytes": 237774
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/projects/stripe-mini-app",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1896,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 26,
+        "scriptBytes": 128156,
+        "totalBytes": 248713
+      },
+      {
+        "url": "https://evgenii-rubin.vercel.app/projects/admin-dashboard",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "largestContentfulPaintMs": 1898,
+        "cumulativeLayoutShift": 0,
+        "totalBlockingTimeMs": 25,
+        "scriptBytes": 128217,
+        "totalBytes": 239242
+      }
+    ]
+  },
+  "observatory": {
+    "grade": "A+",
+    "score": 115,
+    "testsPassed": 12,
+    "testsQuantity": 12,
+    "detailsUrl": "https://developer.mozilla.org/en-US/observatory/analyze?host=evgenii-rubin.vercel.app"
+  }
+}
